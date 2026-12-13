@@ -1,37 +1,30 @@
 [
   {
-    "file": "மந்தை மாந்தர்கள் by லதா.avif",
-    "title": "மந்தை மாந்தர்கள்",
-    "author": "லதா",
-    "genre": "Non-fiction",
-    "description": "கூட்டத்தோடு சேர்ந்து சிந்திக்கும், நடக்கும் மனிதர்களின் மந்தை மனப்பான்மையைப் பற்றிப் பேசும் தமிழ் நூல்."
+    "file": "The Final Empire.jpg",
+    "title": "Mistborn: The Final Empire",
+    "author": "Brandon Sanderson",
+    "genre": "Fantasy",
+    "description": "In a world of ash and mist ruled by an immortal tyrant, a street thief named Vin discovers she has rare magical powers and joins a crew plotting the impossible: overthrowing the Lord Ruler. An inventive fantasy heist with a clever magic system."
   },
   {
-    "file": "Factfulness by Hans Rosling.avif",
-    "title": "Factfulness",
-    "author": "Hans Rosling",
-    "genre": "Non-fiction",
-    "description": "A physician and statistician shows why we are so often wrong about the world, and how ten instincts distort our view. A hopeful, data-driven guide to seeing how much has actually improved."
+    "file": "என் இனிய இயந்திரா.webp",
+    "title": "என் இனிய இயந்திரா",
+    "author": "சுஜாதா",
+    "genre": "Science Fiction",
+    "description": "சுஜாதாவின் புகழ்பெற்ற அறிவியல் புனைகதை. ஜீனோ என்ற இயந்திர நாயும் அதைச் சுற்றிய மர்மங்களும் நிறைந்த, வேகமான நடையில் எழுதப்பட்ட தமிழ் அறிவியல் புதினம்."
   },
   {
-    "file": "On the Origin of Species by Charles Darwin.avif",
-    "title": "On the Origin of Species",
-    "author": "Charles Darwin",
-    "genre": "Science / Classic",
-    "description": "The 1859 book that changed biology forever. Darwin lays out his theory of evolution by natural selection, built from years of patient observation of finches, pigeons, barnacles, and the diversity of life."
+    "file": "The Housemaid.avif",
+    "title": "The Housemaid",
+    "author": "Freida McFadden",
+    "genre": "Thriller",
+    "description": "Millie takes a live-in job with the wealthy Winchester family, desperate for a fresh start. But behind the perfect home are unsettling secrets and a twist-filled game of who is really in danger."
   },
   {
-    "file": "Behave by Robert M. Sapolsky.avif",
-    "title": "Behave",
-    "author": "Robert M. Sapolsky",
-    "genre": "Non-fiction",
-    "description": "Why do we do what we do? A neuroscientist traces a single act of behavior back through the brain, hormones, childhood, genes, and culture to explain our capacity for both cruelty and compassion."
-  },
-  {
-    "file": "Lifespan- Why We Age―and Why We Don't Have To by David A. Sinclair.avif",
-    "title": "Lifespan: Why We Age—and Why We Don't Have To",
-    "author": "David A. Sinclair",
-    "genre": "Non-fiction",
-    "description": "A Harvard geneticist argues that aging is a disease that can be slowed, and perhaps reversed. A tour of the latest longevity research and what it could mean for how long and how well we live."
+    "file": "The Great Gatsby.avif",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "genre": "Classic",
+    "description": "In the Jazz Age, the mysterious millionaire Jay Gatsby throws lavish parties in pursuit of a lost love. Fitzgerald's short, shimmering classic about ambition, wealth, and the cost of the American Dream."
   }
 ]
